@@ -5,7 +5,7 @@ number = random.randint(-10000, 10000)
 # YOUR CODE HERE
 last_num = abs(number) % 10
 
-if number > 0:
+if number < 0:
     last_num = -last_num
 
 if last_num > 5:
